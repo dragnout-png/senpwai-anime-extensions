@@ -1,0 +1,23 @@
+{
+  "id": "nyaa",
+  "name": "Nyaa.si",
+  "version": "1.0.0",
+  "apiVersion": 1,
+  "color": "#5B8DB8",
+  "hosts": [
+    "nyaa.si"
+  ],
+  "browserHosts": [],
+  "hostConcurrency": {
+    "nyaa.si": 3
+  },
+  "sources": [
+    {
+      "id": "nyaa",
+      "name": "Nyaa.si",
+      "capabilities": [
+        "torrentSearch"
+      ]
+    }
+  ]
+}
