@@ -1,0 +1,18 @@
+
+{
+  "formatVersion": 1,
+  "name": "dragnout-png Anime Extensions",
+  "extensions": [
+    {
+      "id": "nyaa",
+      "name": "Nyaa.si",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "nyaa",
+      "files": {
+        "manifest.json": "a5bdc8e6e86655f73f53d38bdcdeb6733008eb05c3d2de72c1d115e13e6f7934",
+        "index.js": "42f2aad4ff5ddf1cd51373baa0cb22cf70fc9582ecc749a078d1cb5953ac1f9a"
+      }
+    }
+  ]
+}
